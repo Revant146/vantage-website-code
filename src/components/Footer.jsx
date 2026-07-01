@@ -19,7 +19,7 @@ export default function Footer() {
         </a>
         <div className="foot-copy">© 2025 Vantage AI Consulting</div>
         <div className="foot-links">
-          <a href="mailto:hello@vantageai.in">hello@vantageai.in</a>
+          <a href="mailto:vantageai0@gmail.com">vantageai0@gmail.com</a>
           <span className="sep">|</span>
           <a href={CALENDLY} target="_blank" rel="noreferrer">Book a call</a>
         </div>

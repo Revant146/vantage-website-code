@@ -49,10 +49,6 @@ export default function About() {
               </li>
               <li className="v-item">
                 <div className="v-ck">✓</div>
-                2 new clients per quarter at reduced rates
-              </li>
-              <li className="v-item">
-                <div className="v-ck">✓</div>
                 Currently accepting applications
               </li>
             </ul>
